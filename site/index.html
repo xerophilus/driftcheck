@@ -236,6 +236,27 @@
         margin-top: 60px;
       }
 
+      footer .footer-links {
+        margin-top: 10px;
+      }
+
+      footer .footer-links a {
+        color: #666;
+      }
+
+      footer .peerpush-badge {
+        display: block;
+        margin: 24px auto 0;
+        line-height: 0;
+      }
+
+      footer .peerpush-badge img {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+      }
+
       @media (max-width: 768px) {
         h1 {
           font-size: 2rem;
@@ -244,6 +265,10 @@
         .pricing-options {
           flex-direction: column;
           align-items: center;
+        }
+
+        footer .peerpush-badge {
+          margin-top: 20px;
         }
       }
     </style>
@@ -429,10 +454,25 @@
 
       <footer>
         <p>&copy; 2026 deploydrift. Privacy-first environment drift detection.</p>
-        <p style="margin-top: 10px">
-          <a href="https://github.com/xerophilus/driftcheck" style="color: #666">GitHub</a> ·
-          <a href="https://github.com/xerophilus/driftcheck#readme" style="color: #666">Documentation</a>
+        <p class="footer-links">
+          <a href="https://github.com/xerophilus/driftcheck">GitHub</a> ·
+          <a href="https://github.com/xerophilus/driftcheck#readme">Documentation</a>
         </p>
+        <a
+          class="peerpush-badge"
+          href="https://peerpush.com/p/deploydrift-uurs"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://peerpush.com/p/deploydrift-uurs/badge.png"
+            alt="deploydrift on PeerPush"
+            width="230"
+            height="65"
+            loading="lazy"
+            style="width: 230px; height: auto;"
+          />
+        </a>
       </footer>
     </div>
   </body>
